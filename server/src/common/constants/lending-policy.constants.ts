@@ -1,0 +1,6 @@
+export const LENDING_POLICY = {
+  BASE_BORROWING_DAYS: 14,
+  MAX_RENEWALS: 1,
+  RENEWAL_DAYS: 7,
+  FINE_PER_DAY: 5,
+} as const;
